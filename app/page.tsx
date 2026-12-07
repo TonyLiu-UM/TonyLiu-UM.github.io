@@ -22,7 +22,7 @@ const researchQuestions = [
   {
     title: 'What happens after a model relies on an error?',
     copy: 'I use formal proof checks and paired replays to see where reasoning goes wrong and which kinds of evidence help a model recover.',
-    projects: 'Lean2Isabelle · LCoT · Dual-Replay',
+    projects: 'Lean2Isabelle · After the Mistake Is Used · Dual-Replay',
   },
 ];
 
@@ -41,12 +41,12 @@ type Project = {
 
 const currentProjects: Project[] = [
   {
-    title: 'Post-Consumption Error Fate in Reasoning Traces: A State-Paired Protocol for Reuse and Repair',
-    subtitle: 'LCoT',
+    title: 'After the Mistake Is Used: Measuring Reuse, Repair, and Relapse under Targeted Verification Instructions',
+    subtitle: 'Following an error through a reasoning trace',
     status: 'Manuscript in preparation for ACL 2027',
     tone: 'ongoing',
     copy: 'I led the design of a protocol that compares continuations from the same point after a model has used an incorrect claim. I ran all the experiments and wrote the current manuscript draft.',
-    detail: 'The study includes 3,840 continuations from five model checkpoints and 96 constructed states. In matched comparisons, prompting the model to check the claim was associated with 13.65 percentage points less error reuse and 8.63 points more repair.',
+    detail: 'Across 3,840 continuations from 96 constructed reasoning histories and five model checkpoints, we compared a request to check a specific step with a request to continue. With the targeted check, the rate of labeled error reuse fell by 13.0 percentage points and explicit repair rose by 7.8 points.',
     detailLabel: 'Draft results',
     role: 'Aug 2026–present · With Prof. Derek F. Wong',
   },
@@ -122,7 +122,7 @@ const selectedProjects: Project[] = [
   {
     title: 'CARE',
     subtitle: 'Choosing reaction experiments under a fixed budget',
-    status: 'Under review at AAAI 2027',
+    status: 'Submitted to TMLR',
     tone: 'review',
     copy: 'I designed the decision logic that checks a language model’s scoring program and compares its recommendation with a numerical default. The controller logs each choice before seeing the outcome and uses the result to decide whether to keep, revise, or replace the program.',
     detail: 'In offline replay across eight tasks with 30 matched seeds per task, CARE ranked first among the evaluated methods on normalized regret, best-so-far AUC, and Top-1% Success@15.',
@@ -180,18 +180,19 @@ const publications = [
     href: '/papers/lean2isabelle.pdf',
   },
   {
-    group: 'Manuscripts under review',
+    group: 'Submitted manuscripts',
     title: 'Ignored or Recovered? Dual-Replay Provenance for Chest X-Ray Agents',
     authors: 'Guanyu Liu, Zhengshan Wang, Long Chen',
   },
   {
-    group: 'Manuscripts under review',
+    group: 'Submitted manuscripts',
     title: 'CARE: Context-Aware Ranking Evolution with Executable Scoring Programs for Budgeted Reaction Optimization',
     authors: 'Guanyu Liu*, Weiyi Kong*, Chao Tang*, Zeyu Wang, Boer Zhang, Baiqing Li, Peiyu Zhang, Tianyu Shi',
+    venue: 'Submitted to Transactions on Machine Learning Research (TMLR)',
     href: 'https://arxiv.org/abs/2606.14581',
   },
   {
-    group: 'Manuscripts under review',
+    group: 'Submitted manuscripts',
     title: 'Learning Center-Section Segmentation from Neighbors: Blind-Center Context Distillation for Unsupervised Domain Adaptation',
     authors: 'Guanyu Liu, Zhengshan Wang, Long Chen',
   },
@@ -214,7 +215,7 @@ function ProjectCard({ project, compact = false }: { project: Project; compact?:
 }
 
 export default function Home() {
-  const publicationGroups = ['Published and accepted', 'Manuscripts under review'];
+  const publicationGroups = ['Published and accepted', 'Submitted manuscripts'];
 
   return (
     <main>
@@ -338,7 +339,7 @@ export default function Home() {
 
           <footer>
             <span>© 2026 Guanyu Liu</span>
-            <span>Last updated November 2026</span>
+            <span>Last updated December 2026</span>
           </footer>
         </div>
       </div>

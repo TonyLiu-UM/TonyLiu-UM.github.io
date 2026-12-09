@@ -56,9 +56,9 @@ const currentProjects: Project[] = [
     status: 'Ongoing research',
     tone: 'ongoing',
     copy: 'I use labeled source data to estimate which answers are likely to be correct, then use those estimates to rank prompts on an unlabeled target set. During cross-fitting, I keep responses to each source item in the same fold.',
-    detail: 'On 40 GSM8K prompts, Spearman ρ was 0.721, versus 0.571 for mean pairwise agreement and 0.558 for majority pseudo-labeling. Combining IPU with agreement retained ρ = 0.680 with 80% fewer target responses.',
+    detail: 'On a development pool of 40 GSM8K prompts, Spearman ρ with target accuracy was 0.721 for IPU, 0.571 for mean pairwise agreement, and 0.558 for majority pseudo-labeling. In offline replay using 20% of the target responses, combining IPU with agreement gave a mean ρ of 0.680.',
     detailLabel: 'Results',
-    role: 'Jun 2026–present · Began at MAPLE Lab',
+    role: 'Project ongoing · MAPLE Lab visit, Jun–Oct 2026',
   },
   {
     title: 'Selection-Aware Self-Evolving Agents',
@@ -183,6 +183,7 @@ const publications = [
     group: 'Submitted manuscripts',
     title: 'Ignored or Recovered? Dual-Replay Provenance for Chest X-Ray Agents',
     authors: 'Guanyu Liu, Zhengshan Wang, Long Chen',
+    venue: 'Submitted to ICASSP 2027',
   },
   {
     group: 'Submitted manuscripts',
@@ -195,6 +196,7 @@ const publications = [
     group: 'Submitted manuscripts',
     title: 'Learning Center-Section Segmentation from Neighbors: Blind-Center Context Distillation for Unsupervised Domain Adaptation',
     authors: 'Guanyu Liu, Zhengshan Wang, Long Chen',
+    venue: 'Submitted to ICASSP 2027',
   },
 ];
 
@@ -242,7 +244,7 @@ export default function Home() {
           </div>
           <h2>Guanyu Liu</h2>
           <p className="profile-role">Undergraduate researcher</p>
-          <p className="profile-interest">Language model reasoning and reliable agents</p>
+          <p className="profile-interest">Reliable LLM reasoning, LLM evaluation, post-training, and self-evolving agents</p>
           <ul className="profile-facts">
             <li><MapPin size={16} /> Macau</li>
             <li><GraduationCap size={16} /> <a href="https://www.um.edu.mo/" target="_blank">University of Macau</a></li>
@@ -263,7 +265,7 @@ export default function Home() {
                 I’m a final-year undergraduate in <strong>Statistics and Data Science</strong> at the <a href="https://www.um.edu.mo/" target="_blank"><strong>University of Macau</strong></a>. At the <a href="http://nlp2ct.cis.um.edu.mo/" target="_blank"><strong>NLP2CT Lab</strong></a>, I work with <a href="https://www.fst.um.edu.mo/personal/derek-wong/" target="_blank"><strong>Prof. Derek F. Wong</strong></a> on how language models recover from errors in long reasoning traces. I also work with <a href="https://fic.um.edu.mo/zh-hant/people/mengqu/" target="_blank"><strong>Dr. Meng Qu</strong></a> on self-evolving agents for quantitative research.
               </p>
               <p>
-                With <strong>Prof. Long Chen</strong>, I’ve studied how multimodal agents recover from faulty tool evidence. As a visiting student at MAPLE Lab, Westlake University, I worked with <a href="https://en.westlake.edu.cn/faculty/guojun-qi.html" target="_blank"><strong>Prof. Guojun Qi</strong></a> on selecting prompts for new domains without target labels.
+                With <strong>Prof. Long Chen</strong>, I’ve studied how multimodal agents recover from faulty tool evidence. From June to October 2026, I was a visiting student at Westlake University’s MAPLE Lab, where I worked with <a href="https://en.westlake.edu.cn/faculty/guojun-qi.html" target="_blank"><strong>Prof. Guojun Qi</strong></a> on selecting prompts without labeled examples from the target domain.
               </p>
             </div>
             <div className="credibility-strip" aria-label="Selected research highlights">

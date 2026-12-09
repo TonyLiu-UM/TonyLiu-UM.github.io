@@ -12,7 +12,7 @@ const newsreader = Newsreader({
 
 export const metadata: Metadata = {
   title: 'Guanyu Liu — Research',
-  description: 'Guanyu Liu studies reliable self-evolving agents, language-model reasoning, and learning under imperfect feedback.',
+  description: 'Guanyu Liu studies reliable LLM reasoning, LLM evaluation, post-training, and self-evolving agents at the University of Macau.',
   robots: {
     index: false,
     follow: false,

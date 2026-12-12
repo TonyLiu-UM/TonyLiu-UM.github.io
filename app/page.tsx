@@ -122,10 +122,10 @@ const selectedProjects: Project[] = [
   {
     title: 'CARE',
     subtitle: 'Choosing reaction experiments under a fixed budget',
-    status: 'Submitted to TMLR',
+    status: 'Submitted to AAMAS 2027',
     tone: 'review',
     copy: 'I designed the decision logic that checks a language model’s scoring program and compares its recommendation with a numerical default. The controller logs each choice before seeing the outcome and uses the result to decide whether to keep, revise, or replace the program.',
-    detail: 'In offline replay across eight tasks with 30 matched seeds per task, CARE ranked first among the evaluated methods on normalized regret, best-so-far AUC, and Top-1% Success@15.',
+    detail: 'On Olympus Suzuki (i), each method had 15 trials to find a reaction condition in the top 1% by simulated yield. CARE succeeded in all 30 offline runs, compared with 29 for GP log-EI and 18 for the numerical reference.',
     detailLabel: 'Results',
     role: 'Co-first author',
     href: 'https://arxiv.org/abs/2606.14581',
@@ -189,7 +189,7 @@ const publications = [
     group: 'Submitted manuscripts',
     title: 'CARE: Context-Aware Ranking Evolution with Executable Scoring Programs for Budgeted Reaction Optimization',
     authors: 'Guanyu Liu*, Weiyi Kong*, Chao Tang*, Zeyu Wang, Boer Zhang, Baiqing Li, Peiyu Zhang, Tianyu Shi',
-    venue: 'Submitted to Transactions on Machine Learning Research (TMLR)',
+    venue: 'Submitted to AAMAS 2027',
     href: 'https://arxiv.org/abs/2606.14581',
   },
   {
